@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pengecekan Data Pencabutan</title>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ece9f7, #f6f4fb);
+        margin: 0;
+        padding: 40px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .title {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 20px;
+    }
+
+    /* SEARCH */
+    .search-box {
+        margin-bottom: 15px;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        outline: none;
+        font-size: 14px;
+    }
+
+    .search-box input:focus {
+        border-color: #6a5acd;
+    }
+
+    /* MENU ATAS */
+    .top-menu {
+        margin-bottom: 20px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        padding: 10px 16px;
+        background: #6a5acd;
+        color: #fff;
+        border-radius: 10px;
+        text-decoration: none;
+        font-size: 13px;
+        transition: 0.2s;
+        display: inline-block;
+    }
+
+    .menu-btn:hover {
+        background: #5848c2;
+    }
+
+    /* GRID */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .card {
+        background: #fff;
+        padding: 18px;
+        border-radius: 12px;
+        text-align: center;
+        text-decoration: none;
+        color: #333;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        transition: all 0.25s ease;
+        border: 1px solid transparent;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        background: #f8f6ff;
+        border-color: #d4c9ff;
+    }
+
+    .number {
+        font-size: 13px;
+        color: #6a5acd;
+        margin-bottom: 6px;
+        font-weight: bold;
+    }
+
+    .text {
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+        .grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="title">Pengecekan Data Pencabutan</div>
+    <div class="subtitle">Bapas Kelas I Makassar</div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari UPT...">
+    </div>
+
+    <!-- MENU -->
+    <div class="top-menu">
+        <a href="https://view-awesome-table.com/-OqDrt1Z4HRv-rLKOiDM/view" class="menu-btn">📄 SK TERBIT</a>
+
+        <!-- INPUT PENCABUTAN JADI MENU -->
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeJWKxeeSf72wdk-5fbgTY92kppUr-bDTdgPUHnvJETBlDiFQ/viewform" class="menu-btn">📝 INPUT PENCABUTAN</a>
+    </div>
+
+    <!-- GRID -->
+    <div class="grid" id="gridData">
+
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=341050610#gid=341050610" class="card"><div class="number">1</div><div class="text">LP MAKASSAR</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1561515093#gid=1561515093" class="card"><div class="number">2</div><div class="text">LP BULUKUMBA</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1662735963#gid=1662735963" class="card"><div class="number">3</div><div class="text">LP PAREPARE</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1558024604#gid=1558024604" class="card"><div class="number">4</div><div class="text">LP TAKALAR</div></a>
+
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=278083344#gid=278083344" class="card"><div class="number">5</div><div class="text">LP MAROS</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=486372661#gid=486372661" class="card"><div class="number">6</div><div class="text">LPKA MAROS</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1747240566#gid=1747240566" class="card"><div class="number">7</div><div class="text">LPN SUNGGUMINASA</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1491773130#gid=1491773130" class="card"><div class="number">8</div><div class="text">LPP SUNGGUMINASA</div></a>
+
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1011877150#gid=1011877150" class="card"><div class="number">9</div><div class="text">RT BANTAENG</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=859273772#gid=859273772" class="card"><div class="number">10</div><div class="text">RT BARRU</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1776096462#gid=1776096462" class="card"><div class="number">11</div><div class="text">RT JENEPONTO</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1754771297#gid=1754771297" class="card"><div class="number">12</div><div class="text">RT MAKASSAR</div></a>
+
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1425818271#gid=1425818271" class="card"><div class="number">13</div><div class="text">RT MALINO</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1443402497#gid=1443402497" class="card"><div class="number">14</div><div class="text">RT PANGKEP</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=2096015846#gid=2096015846" class="card"><div class="number">15</div><div class="text">RT PINRANG</div></a>
+        <a href="https://docs.google.com/spreadsheets/d/18cwXdlTkvv24T1xbz6G0dM5ICrn5FNJDaFbtZ1CyO4s/edit?gid=1571449426#gid=1571449426" class="card"><div class="number">16</div><div class="text">RT SELAYAR</div></a>
+
+    </div>
+</div>
+
+<script>
+document.getElementById("searchInput").addEventListener("keyup", function() {
+    let filter = this.value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let text = card.innerText.toLowerCase();
+        card.style.display = text.includes(filter) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+</html>
